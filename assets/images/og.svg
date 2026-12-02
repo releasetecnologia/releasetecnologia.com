@@ -10,9 +10,9 @@
   <rect width="1200" height="630" fill="#fff"/>
   <rect width="1200" height="16" fill="url(#faixa)"/>
   <rect y="614" width="1200" height="16" fill="url(#faixa)"/>
-  <!-- logo.png recortado na marca (sem a moldura branca) -->
+  <!-- logo.jpg recortado na marca (sem a moldura branca) -->
   <svg x="80" y="172" width="300" height="286" viewBox="225 310 586 558">
-    <image href="logo.png" width="1024" height="1024"/>
+    <image href="logo.jpg" width="1024" height="1024"/>
   </svg>
   <g font-family="DM Sans, system-ui, sans-serif" fill="#1a0a0a">
     <text x="440" y="222" font-size="38" font-weight="500" letter-spacing="-.8">Release <tspan font-weight="700" fill="#550909">Tecnologia</tspan></text>

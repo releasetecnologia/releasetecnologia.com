@@ -502,6 +502,34 @@ a {
   color: var(--text-muted);
 }
 
+/* Páginas de serviço */
+.hero--page {
+  min-height: 0;
+}
+
+.hero--page h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+.hero--page .hero__actions {
+  margin-bottom: 0;
+}
+
+.breadcrumb {
+  margin-bottom: 1.25rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.breadcrumb a {
+  color: var(--red-600);
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
 /* Sections */
 .section {
   padding: 6rem 0;
@@ -639,6 +667,7 @@ a {
   font-size: 0.9375rem;
   font-weight: 600;
   color: var(--red-600);
+  margin-right: 1.25rem;
 }
 
 .service__link span:last-child {
@@ -895,6 +924,12 @@ a {
   gap: 1.5rem;
 }
 
+.footer__nav--services {
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
 .footer__nav a {
   font-size: 0.875rem;
   color: var(--text-muted);
@@ -1070,6 +1105,11 @@ a {
   .footer__inner {
     flex-direction: column;
     text-align: center;
+  }
+
+  .footer__nav--services {
+    flex-basis: auto;
+    justify-content: center;
   }
 }
 
