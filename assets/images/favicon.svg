@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="225 296 586 586">
+  <!-- Marca vetorizada a partir de logo.png, nas cores da marca -->
   <defs>
-    <clipPath id="favicon-mark">
-      <path d="M0 0h32v32H6.5Q0 32 0 25.5V0z"/>
-    </clipPath>
+    <clipPath id="marca"><path d="M225 310h586v558H265q-40 0-40-40z"/></clipPath>
   </defs>
-  <g clip-path="url(#favicon-mark)">
-    <rect width="32" height="8" fill="#550909"/>
-    <rect y="8" width="32" height="8" fill="#8a1010"/>
-    <rect y="16" width="32" height="8" fill="#c41616"/>
-    <rect y="24" width="32" height="8" fill="#ee1c1c"/>
+  <g clip-path="url(#marca)">
+    <path fill="#550909" d="M225 310h586v144H225z"/>
+    <path fill="#8a1010" d="M225 454h586v138H225z"/>
+    <path fill="#c41616" d="M225 592h586v138H225z"/>
+    <path fill="#ee1c1c" d="M225 730h586v138H225z"/>
+    <path fill="#fff" fill-rule="evenodd" d="M345 437h278c99 0 152 55 152 156 0 78-32 128-90 145l126 126v4H639L469 697v171H345zm123 124v62h153q30 0 30-31t-30-31z"/>
   </g>
-  <path fill="#fff" d="M8 6h8.5c3.5 0 5.6 1.8 5.6 4.7 0 1.9-1 3.3-2.6 4L22 26h-4.8l-2.9-5H12v5H8V6zm4.2 8h3.5c1.6 0 2.4-.7 2.4-1.9s-.8-1.9-2.4-1.9h-3.5v3.8z"/>
 </svg>

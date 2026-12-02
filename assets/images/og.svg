@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="faixa" x1="0" x2="1">
+      <stop offset="0" stop-color="#550909"/>
+      <stop offset=".33" stop-color="#8a1010"/>
+      <stop offset=".66" stop-color="#c41616"/>
+      <stop offset="1" stop-color="#ee1c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#fff"/>
+  <rect width="1200" height="16" fill="url(#faixa)"/>
+  <rect y="614" width="1200" height="16" fill="url(#faixa)"/>
+  <!-- logo.png recortado na marca (sem a moldura branca) -->
+  <svg x="80" y="172" width="300" height="286" viewBox="225 310 586 558">
+    <image href="logo.png" width="1024" height="1024"/>
+  </svg>
+  <g font-family="DM Sans, system-ui, sans-serif" fill="#1a0a0a">
+    <text x="440" y="222" font-size="38" font-weight="500" letter-spacing="-.8">Release <tspan font-weight="700" fill="#550909">Tecnologia</tspan></text>
+    <g font-size="66" font-weight="700" letter-spacing="-2">
+      <text x="440" y="316">Tecnologia e IA que</text>
+      <text x="440" y="390"><tspan fill="#e01818">transformam</tspan> negócios</text>
+    </g>
+    <text x="440" y="452" font-size="27" font-weight="500" fill="#6b5555">IA, consultoria e software sob medida</text>
+  </g>
+</svg>
